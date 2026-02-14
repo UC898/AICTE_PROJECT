@@ -1,0 +1,13 @@
+matplotlib>=3.8.0
+notebook>=7.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+Pillow>=10.0.0
+python-dateutil>=2.8.2
+python-decouple>=3.8
+python-engineio>=4.9.0
+python-slugify>=8.0.1
+python-socketio>=5.11.0
+scikit-learn>=1.4.0
+torch>=2.1.0
+torchvision>=0.16.0
